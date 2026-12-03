@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F6F7F5">
+<title>صدقة جارية | صلاح القصراوي</title>
+<meta name="description" content="تطبيق صدقة جارية باسم المغفور له بإذن الله صلاح القصراوي — مسبحة إلكترونية وأدعية للمتوفى.">
+<meta property="og:title" content="صدقة جارية | صلاح القصراوي">
+<meta property="og:description" content="مسبحة إلكترونية وأدعية للمتوفى.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F6F7F5;--surface:#fff;--text:#18201E;--muted:#52605C;--border:#DCE2DF;--soft:#ECEFED;--green:#1B6B58;--green2:#2A8770;--gold:#C7A459}
+:root.dark{--bg:#0D1311;--surface:#151E1B;--text:#ECF1EF;--muted:#96ABA3;--border:#1E2A26;--soft:#202E29;--green:#49B396;--green2:#2A8770;--gold:#D4AE5E}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-tap-highlight-color:transparent}body{margin:0;min-height:100vh;background:var(--bg);color:var(--text);font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:hidden;transition:background .2s,color .2s}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offset:3px}.display{font-family:"Amiri",Georgia,serif}
+header{height:64px;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10}
+.header-inner{max-width:1152px;height:100%;margin:auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{border:0;background:none;color:var(--text);font-size:25px;font-weight:bold;white-space:nowrap}
+nav.desktop{display:flex;gap:28px}nav button,.theme-btn{border:0;background:none;color:var(--muted);padding:10px 4px;font-size:14px}nav button.active{color:var(--green);font-weight:700;border-bottom:2px solid var(--green)}
+.theme-btn{border:1px solid var(--border);border-radius:12px;background:var(--bg);padding:10px 14px;color:var(--text)}
+main{max-width:1152px;margin:auto;padding:30px 20px 90px}
+.hero,.panel,.tile,.dua-card,.share-panel{background:var(--surface);border:1px solid var(--border);border-radius:24px}
+.hero{text-align:center;padding:44px 28px}.ornament{color:var(--green);font-size:40px;margin-bottom:8px}.eyebrow{font-size:13px;color:var(--muted);margin:0 0 8px}.hero h1{font-size:48px;margin:0}.gold-line{height:1px;width:80px;background:var(--gold);margin:22px auto}.hero-dua{font-size:25px;line-height:1.9;max-width:780px;margin:auto;color:var(--text)}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:26px}
+.primary,.secondary,.small-btn{min-height:46px;border-radius:14px;padding:11px 22px;border:1px solid var(--border);font-weight:600}
+.primary{background:var(--green2);color:white;border-color:var(--green2)}.secondary,.small-btn{background:var(--bg);color:var(--text)}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:22px 0}
+.tile{width:100%;text-align:right;padding:22px;display:flex;flex-direction:column;gap:18px;color:var(--text)}.tile-top,.tile-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px}.tile p{color:var(--muted);font-size:14px;line-height:1.8;margin:8px 0 0}.count-label,.tile-bottom span:last-child{color:var(--green);font-size:13px;font-weight:700}.tile-bottom{border-top:1px solid var(--soft);padding-top:13px;font-size:12px;color:var(--muted)}
+.share-panel{padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:15px}.share-panel p{color:var(--muted);font-size:14px;margin:0}
+.section-title{text-align:center;margin:0 0 24px}.section-title h1{font-size:38px;margin:0 0 4px}.section-title p{font-size:14px;color:var(--muted);margin:0}
+.tasbih-grid{display:grid;grid-template-columns:5fr 7fr;gap:22px;align-items:start}.panel{padding:22px}.panel-heading{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:14px;font-weight:700;font-size:14px}
+.dhikr-list{display:grid;gap:10px}.dhikr-choice{width:100%;padding:13px 15px;border-radius:15px;border:1px solid var(--border);background:var(--bg);color:var(--text);display:flex;align-items:center;justify-content:space-between;text-align:right;gap:10px;min-height:52px}.dhikr-choice.selected{background:var(--green2);border-color:var(--green2);color:#fff}.dhikr-choice .display{font-size:20px;font-weight:bold}.muted{color:var(--muted)}
+.counter-panel{display:flex;flex-direction:column;align-items:center;gap:22px;padding:32px 20px}.counter-subtitle{font-size:14px;color:var(--muted);text-align:center}
+.counter-wrap{width:280px;height:280px;position:relative;display:grid;place-items:center}.ring{width:100%;height:100%;transform:rotate(-90deg)}.ring circle{fill:none;stroke-width:7}.ring .track{stroke:var(--soft)}.ring .progress{stroke:var(--green);stroke-linecap:round;transition:stroke-dashoffset .15s}
+.tap-button{position:absolute;inset:16px;border-radius:50%;border:1px solid var(--border);background:var(--bg);color:var(--text);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;user-select:none;transition:transform .1s}.tap-button:active{transform:scale(.96)}.tap-button .dhikr{font-size:24px;color:var(--green);font-weight:bold}.big-count{font-size:58px;font-weight:700;line-height:1}
+.counter-meta{font-size:13px;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap;justify-content:center;text-align:center}
+.button-row{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.small-btn{font-size:14px;padding:9px 17px}.small-btn:disabled{opacity:.45;cursor:not-allowed}
+.duas-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.dua-card{padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}.dua-category{font-size:12px;color:var(--muted)}.dua-text{font-size:22px;line-height:1.95;margin:10px 0 0}.dua-actions{display:flex;gap:9px;border-top:1px solid var(--soft);padding-top:14px}.dua-actions button,.dua-actions a{flex:1;display:flex;justify-content:center;align-items:center;gap:7px;text-decoration:none;font-size:13px;min-height:43px;border-radius:12px;padding:8px;border:1px solid var(--border);background:var(--bg);color:var(--text)}.dua-actions a{background:var(--green2);color:white;border-color:var(--green2)}
+footer{text-align:center;border-top:1px solid var(--border);padding:22px;color:var(--muted);font-size:12px}
+.mobile-nav{display:none}
+.toast{position:fixed;bottom:86px;left:50%;transform:translateX(-50%);background:var(--text);color:var(--bg);padding:10px 18px;border-radius:12px;font-size:13px;z-index:30;opacity:0;pointer-events:none;transition:opacity .2s}.toast.show{opacity:1}
+@media(max-width:760px){header{height:58px}.header-inner{padding:0 14px}.brand{font-size:21px}nav.desktop{display:none}.theme-btn{font-size:12px;padding:9px 10px}main{padding:20px 14px 100px}.hero{padding:30px 17px}.hero h1{font-size:39px}.hero-dua{font-size:21px}.tiles,.tasbih-grid,.duas-grid{grid-template-columns:1fr}.tile{padding:19px}.share-panel{flex-direction:column;text-align:center}.panel{padding:17px}.counter-panel{padding:25px 12px}.counter-wrap{width:260px;height:260px}.dua-card{padding:18px}.dua-text{font-size:21px}.section-title h1{font-size:32px}.mobile-nav{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;bottom:0;inset-inline:0;z-index:20;background:color-mix(in srgb,var(--surface) 96%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--border);padding:7px 8px calc(7px + env(safe-area-inset-bottom));}.mobile-nav button{border:0;background:none;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;padding:5px}.mobile-nav button.active{color:var(--green);font-weight:700}footer{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<header><div class="header-inner">
+<button class="brand display" onclick="navigate('home')">صلاح القصراوي</button>
+<nav class="desktop" aria-label="التنقل الرئيسي">
+<button data-nav="home" onclick="navigate('home')">الرئيسية</button><button data-nav="tasbih" onclick="navigate('tasbih')">المسبحة الإلكترونية</button><button data-nav="duas" onclick="navigate('duas')">قسم الأدعية</button>
+</nav>
+<button class="theme-btn" id="themeToggle" onclick="toggleTheme()">☾ الوضع الليلي</button>
+</div></header>
+<main id="app"></main>
+<footer>صدقة جارية عن روح صلاح القصراوي · رحمه الله وغفر له وأسكنه فسيح جناته</footer>
+<nav class="mobile-nav" aria-label="شريط التنقل السفلي">
+<button data-nav="home" onclick="navigate('home')"><span>⌂</span>الرئيسية</button>
+<button data-nav="tasbih" onclick="navigate('tasbih')"><span>◉</span>المسبحة</button>
+<button data-nav="duas" onclick="navigate('duas')"><span>▤</span>الأدعية</button>
+</nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+"use strict";
+const NAME = "صلاح القصراوي";
+const HERO_DUA = "اللهم اغفر لعبدك صلاح القصراوي وارحمه، وعافه واعفُ عنه، وأكرم نزله، ووسع مدخله، واغسله بالماء والثلج والبرد، ونقِّه من الخطايا كما ينقى الثوب الأبيض من الدنس.";
+const ADHKAR = [
+{id:"subhanallah",text:"سبحان الله وبحمده",subtitle:"كلمتان خفيفتان على اللسان ثقيلتان في الميزان",target:33},
+{id:"astaghfirullah",text:"استغفر الله",subtitle:"طهارة للقلب ومغفرة للذنوب ورفعة للدرجات",target:33},
+{id:"lailahaillallah",text:"لا إله إلا الله",subtitle:"أفضل الذكر وأثقل كلمة في الميزان",target:33},
+{id:"salawat",text:"اللهم صلِّ على محمد",subtitle:"من صلى على النبي صلاة صلى الله عليه بها عشراً",target:33}
+];
+const DUAS = [
+{category:"دعاء جامع بالمغفرة والرحمة",text:"اللهم اغفر لصلاح القصراوي وارحمه، وعافه واعفُ عنه، وأكرم نزله، ووسع مدخله، واغسله بالماء والثلج والبرد، ونقِّه من الذنوب والخطايا كما يُنقّى الثوب الأبيض من الدنس."},
+{category:"دعاء بتثبيته وتنوير قبره",text:"اللهم ثبّت صلاح القصراوي عند السؤال، اللهم آنس وحشته في قبره، واجعل قبره روضةً من رياض الجنة، ولا تجعله حفرةً من حفر النار، وافتح له باباً تهب منه نسائم الجنة لا يُسد أبداً."},
+{category:"دعاء بالإبدال والدرجات العلى",text:"اللهم أبدل صلاح القصراوي داراً خيراً من داره، وأهلاً خيراً من أهله، وأدخله الجنة وأعذه من عذاب القبر ومن عذاب النار، واجزه عن الإحسان إحساناً وعن الإساءة عفواً وغفراناً."},
+{category:"دعاء بالستر والقبول يوم الحساب",text:"اللهم إن عبدك صلاح القصراوي في ذمتك وحبل جوارك، فقِه فتنة القبر وعذاب النار، وأنت أهل الوفاء والحق، فاغفر له وارحمه إنك أنت الغفور الرحيم."},
+{category:"دعاء بمضاعفة الحسنات",text:"اللهم إن كان صلاح القصراوي محسناً فزد في حسناته، وإن كان مسيئاً فتجاوز عن سيئاته، اللهم يمّن كتابه، ويسّر حسابه، وثقّل بالحسنات ميزانه، وثبّت على الصراط أقدامه."},
+{category:"دعاء بشفاعة القرآن والصحبة الصالحة",text:"اللهم شفّع فيه نبينا ومصطفاك، واحشره تحت لوائه، واسقه من يده الشريفة شربةً هنيئةً لا يظمأ بعدها أبداً، وأسكنه الفردوس الأعلى من الجنة بغير حساب ولا سابق عذاب."},
+{category:"دعاء لأهله ومحبيه بالصبر",text:"اللهم ارحم صلاح القصراوي رحمةً واسعةً تملأ السماوات والأرض، واربط على قلوب أهله وأحبابه بالصبر والسلوان، واجمعنا به في مستقر رحمتك في جنات النعيم."}
+];
+const KEYS={counts:"salah_tasbih_counts_v1",active:"salah_tasbih_active_dhikr_v1",theme:"salah_theme"};
+let section="home",activeId=ADHKAR[0].id,counts={},undoInfo=null,undoTimer=null;
+function safeGet(key,fallback){try{const value=localStorage.getItem(key);return value===null?fallback:value}catch(e){return fallback}}
+function safeSet(key,value){try{localStorage.setItem(key,value)}catch(e){}}
+try{const saved=JSON.parse(safeGet(KEYS.counts,"{}"));ADHKAR.forEach(d=>{const n=saved[d.id];counts[d.id]=Number.isFinite(n)&&n>=0?Math.floor(n):0})}catch(e){ADHKAR.forEach(d=>counts[d.id]=0)}
+const savedActive=safeGet(KEYS.active,"");if(ADHKAR.some(d=>d.id===savedActive))activeId=savedActive;
+if(safeGet(KEYS.theme,"") === "dark" || (!safeGet(KEYS.theme,"") && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark");
+function total(){return Object.values(counts).reduce((a,b)=>a+b,0)}
+function fmt(n){return n.toLocaleString("ar-EG")}
+function navigate(next){section=next;render();window.scrollTo({top:0,behavior:"smooth"})}
+function toggleTheme(){document.documentElement.classList.toggle("dark");safeSet(KEYS.theme,document.documentElement.classList.contains("dark")?"dark":"light");updateThemeButton()}
+function updateThemeButton(){const dark=document.documentElement.classList.contains("dark");document.getElementById("themeToggle").textContent=dark?"☀ الوضع النهاري":"☾ الوضع الليلي"}
+function toast(message){const el=document.getElementById("toast");el.textContent=message;el.classList.add("show");clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.remove("show"),2000)}
+function sharePage(){const text=`صدقة جارية عن روح ${NAME} — رحمه الله وغفر له.\nنسألكم الدعاء له والتسبيح من خلال هذه الصفحة:\n${location.href}`;window.open("https://wa.me/?text="+encodeURIComponent(text),"_blank","noopener")}
+function homeView(){return `<section class="hero"><div class="ornament" aria-hidden="true">۞</div><p class="eyebrow">صدقة جارية · نسألكم الدعاء له بالرحمة والمغفرة</p><h1 class="display">${NAME}</h1><div class="gold-line"></div><p class="hero-dua display">${HERO_DUA}</p><div class="actions"><button class="primary" onclick="navigate('tasbih')">المسبحة الإلكترونية ←</button><button class="secondary" onclick="navigate('duas')">▤ أدعية للمتوفى</button></div></section>
+<div class="tiles">
+<button class="tile" onclick="navigate('tasbih')"><div><div class="tile-top"><strong>المسبحة الإلكترونية</strong><span class="count-label">${fmt(total())} تسبيحة</span></div><p>سبّح الله واذكره بنية الصدقة الجارية عن روح ${NAME}، مع حفظ عدادك تلقائياً على جهازك.</p></div><div class="tile-bottom"><span>٤ أذكار جاهزة</span><span>فتح المسبحة ←</span></div></button>
+<button class="tile" onclick="navigate('duas')"><div><div class="tile-top"><strong>أدعية للمتوفى</strong><span class="count-label">٧ أدعية</span></div><p>مجموعة من الأدعية للمتوفى باسم ${NAME}، جاهزة للنسخ والمشاركة عبر واتساب.</p></div><div class="tile-bottom"><span>نسخ ومشاركة فورية</span><span>قراءة الأدعية ←</span></div></button>
+</div><div class="share-panel"><p>الدال على الخير كفاعله — شارك صفحة الصدقة الجارية مع الأهل والأصدقاء للدعاء له.</p><button class="secondary" onclick="sharePage()">↗ مشاركة عبر واتساب</button></div>`}
+function tasbihView(){const d=ADHKAR.find(x=>x.id===activeId)||ADHKAR[0],count=counts[d.id]||0,cycle=count%d.target===0&&count>0?d.target:count%d.target,completed=Math.floor(count/d.target),circ=2*Math.PI*118,offset=circ*(1-cycle/d.target);return `<section><div class="section-title"><h1 class="display">المسبحة الإلكترونية</h1><p>صدقة جارية عن روح ${NAME} · يُحفظ العدّاد تلقائياً على جهازك</p></div><div class="tasbih-grid">
+<div class="panel"><div class="panel-heading"><span>اختر الذكر</span><span class="muted">المجموع الكلي: ${fmt(total())}</span></div><div class="dhikr-list">${ADHKAR.map(item=>`<button class="dhikr-choice ${item.id===d.id?"selected":""}" onclick="selectDhikr('${item.id}')" aria-pressed="${item.id===d.id}"><span class="display">${item.text}</span><span>${fmt(counts[item.id]||0)}</span></button>`).join("")}</div></div>
+<div class="panel counter-panel"><p class="counter-subtitle">${d.subtitle}</p><div class="counter-wrap"><svg class="ring" viewBox="0 0 264 264" aria-hidden="true"><circle class="track" cx="132" cy="132" r="118"></circle><circle class="progress" cx="132" cy="132" r="118" stroke-dasharray="${circ}" stroke-dashoffset="${offset}"></circle></svg><button class="tap-button" onclick="increment()" aria-label="تسبيح ${d.text}، العداد الحالي ${count}"><span class="dhikr display">${d.text}</span><span class="big-count">${fmt(count)}</span><span class="muted" style="font-size:12px">اضغط هنا للتسبيح</span></button></div>
+<div class="counter-meta"><span>الدورة الحالية: ${fmt(cycle)} / ${fmt(d.target)}</span><span>·</span><span>الدورات المكتملة: ${fmt(completed)}</span></div><div class="button-row"><button class="small-btn" onclick="resetCount()" ${count===0?"disabled":""}>↻ تصفير العداد</button>${undoInfo&&undoInfo.id===d.id?`<button class="small-btn" onclick="undoReset()">↶ تراجع (${fmt(undoInfo.previous)})</button>`:""}</div></div></div></section>`}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function duasView(){return `<section><div class="section-title"><h1 class="display">أدعية للمتوفى ${NAME}</h1><p>اللهم تقبّل الدعاء واجعله نوراً ورحمةً في قبره · شاركها ليعم الأجر</p></div><div class="duas-grid">${DUAS.map((dua,i)=>`<article class="dua-card"><div><div class="dua-category">${String(i+1).padStart(2,"0")} · ${dua.category}</div><p class="dua-text display">${escapeHtml(dua.text).replaceAll(NAME,`<strong style="color:var(--green)">${NAME}</strong>`)}</p></div><div class="dua-actions"><button onclick="copyDua(${i})" id="copy-${i}">▣ نسخ الدعاء</button><a href="https://wa.me/?text=${encodeURIComponent(dua.text+"\n\nاللهم اغفر لعبدك "+NAME+" وارحمه رحمة واسعة.")}" target="_blank" rel="noopener noreferrer">↗ مشاركة واتساب</a></div></article>`).join("")}</div></section>`}
+function render(){document.getElementById("app").innerHTML=section==="home"?homeView():section==="tasbih"?tasbihView():duasView();document.querySelectorAll("[data-nav]").forEach(b=>b.classList.toggle("active",b.dataset.nav===section));updateThemeButton()}
+function selectDhikr(id){if(!ADHKAR.some(d=>d.id===id))return;activeId=id;safeSet(KEYS.active,id);render()}
+function increment(){counts[activeId]=(counts[activeId]||0)+1;safeSet(KEYS.counts,JSON.stringify(counts));if(navigator.vibrate){try{navigator.vibrate(12)}catch(e){}}render()}
+function resetCount(){const previous=counts[activeId]||0;if(!previous)return;undoInfo={id:activeId,previous};counts[activeId]=0;safeSet(KEYS.counts,JSON.stringify(counts));clearTimeout(undoTimer);undoTimer=setTimeout(()=>{undoInfo=null;render()},5000);render()}
+function undoReset(){if(!undoInfo)return;counts[undoInfo.id]=undoInfo.previous;safeSet(KEYS.counts,JSON.stringify(counts));undoInfo=null;clearTimeout(undoTimer);render()}
+async function copyDua(index){const formatted=DUAS[index].text+`\n\n(صدقة جارية عن روح ${NAME} — رحمه الله)`;try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(formatted)}else{const area=document.createElement("textarea");area.value=formatted;area.setAttribute("readonly","");area.style.position="fixed";area.style.opacity="0";document.body.appendChild(area);area.select();const ok=document.execCommand("copy");document.body.removeChild(area);if(!ok)throw new Error("copy failed")}const button=document.getElementById("copy-"+index);button.textContent="✓ تم النسخ";toast("تم نسخ الدعاء");setTimeout(()=>{if(button.isConnected)button.textContent="▣ نسخ الدعاء"},2000)}catch(e){toast("تعذر النسخ؛ حاولي مرة أخرى")}}
+render();
+</script>
+</body>
+</html>
